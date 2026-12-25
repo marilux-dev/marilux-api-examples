@@ -67,6 +67,14 @@ No dependencies. Run them from the `node` folder.
 | [bars.mjs](node/bars.mjs) | Fetch daily bars with `fetch` and follow pagination | Node 18+ |
 | [websocket.mjs](node/websocket.mjs) | Stream real-time trades with the built-in WebSocket client | Node 22+, Advanced plan |
 
+## Tutorials
+
+- [Backtest an opening range breakout on 1-minute SPY data in Python](https://marilux.dev/en/guides/opening-range-breakout-backtest)
+- [Calculate IV rank and IV percentile in Python](https://marilux.dev/en/guides/iv-rank-python)
+- [Historical 1-minute US stock data: sources compared](https://marilux.dev/en/guides/historical-minute-data)
+- [Historical options data with IV and Greeks: sources compared](https://marilux.dev/en/guides/historical-options-data)
+- [Marilux as a Massive (Polygon.io) alternative](https://marilux.dev/en/guides/polygon-alternative)
+
 ## Things to know
 
 - **Authentication**: send the key as `Authorization: Bearer <key>`, or as the `apiKey` query parameter.
